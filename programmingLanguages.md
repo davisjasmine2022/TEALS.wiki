@@ -1,12 +1,12 @@
 # Here are some of the prgramming/formatting languages that we've discussed 
 
--compiled (performance) Language
- - C/C++
- - Java
- - Fortan
- - Cuda
- - C#
- - Dart
+- Compiled (performance) Language
+  - C/C++
+  - Java
+  - Fortan
+  - Cuda
+  - C#
+  - Dart
 - Interpreted (scripting) languages
   - Lua
   - [python] (programminglanguage-python)
